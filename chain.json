@@ -11,6 +11,34 @@
         "Genesis block - Blockchain Technologies 1"
       ],
       "block_hash": "fb1e96d44fcae8dd9c28bb2dd0053d69772fe6fb6b7f94b58108aa4874e43665"
+    },
+    {
+      "index": 1,
+      "timestamp": "2026-12-16T13:56:11.216649+00:00",
+      "previous_hash": "fb1e96d44fcae8dd9c28bb2dd0053d69772fe6fb6b7f94b58108aa4874e43665",
+      "merkle_root": "a7a99a6d36b7ef38a0fdeb0714a11899e05307696b155aa6c935b52975b82e34",
+      "miner": "Miner1",
+      "nonce": 71,
+      "records": [
+        "reward -> Miner1: 50",
+        "Temirlan -> Nurdaulet 30",
+        "Nurdaulet -> Amir: 15",
+        "Amir -> Temirlan: 5"
+      ],
+      "block_hash": "00cd6a617f9ccbf26649c43d9bcd35183f8b6823aa1a88f679eff16b789cfd91"
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-12-16T13:58:54.265726+00:00",
+      "previous_hash": "00cd6a617f9ccbf26649c43d9bcd35183f8b6823aa1a88f679eff16b789cfd91",
+      "merkle_root": "38197eea9786e8755a63dcead47a43ab641f6d25413f62d1b303e5c86fd19fad",
+      "miner": "Miner2",
+      "nonce": 18,
+      "records": [
+        "reward -> Miner2: 50",
+        "Nursultan -> Tokaev: 28"
+      ],
+      "block_hash": "00fb6e03ba4d8ef84c9a6095a21d4e42081a8eca7ab1dd87e50513d5a8fec0e8"
     }
   ],
   "pending_records": []

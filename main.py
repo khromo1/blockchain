@@ -23,7 +23,7 @@ def run_cli(miner: str, author: str, filepath: str) -> None:
         print_menu(miner=miner, author=author, filepath=filepath, block_count=len(blocks))
         choice = input("Choose an option: ").strip()
         if choice == "1":
-            record = input("Enter record (e.g. Alice -> Bob: 30): ").strip()
+            record = input("Enter record (e.g. Temirlan -> Nurdaulet: 67): ").strip()
             try:
                 chain.add_record(record)
                 print("Record added to waiting list.")

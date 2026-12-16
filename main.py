@@ -3,17 +3,17 @@ import sys
 from blockchain import Blockchain
 
 def print_menu(miner: str, author: str, filepath: str, block_count: int) -> None:
-    print("\n=== My Blockchain ===")
+    print("\nBlockchain: ")
     print(f"Miner: {miner}")
     print(f"author: {author}")
     print(f"file: {filepath}")
     print(f"blocks: {block_count}")
-    print("1. Add a record")
+    print("1. Add record")
     print("2. Show waiting records")
     print("3. Mine")
     print("4. Verify")
-    print("5. Show blocks and block details")
-    print("6. Check a record with a Merkle proof")
+    print("5. Show blocks and details")
+    print("6. Check record with Merkle proof")
     print("0. Exit")
 
 def run_cli(miner: str, author: str, filepath: str) -> None:
@@ -94,10 +94,10 @@ def run_cli(miner: str, author: str, filepath: str) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Bitcoin-style Mini Blockchain Console Client")
     parser.add_argument("--miner", default="Miner1", help="Name of the miner (default: Miner1)")
-    parser.add_argument("--author", default="Student", help="Author name shown in menu")
+    parser.add_argument("--author", default="DefaultUser", help="Author name shown in menu")
     parser.add_argument("--file", default="chain.json", help="Shared blockchain JSON file")
     args = parser.parse_args()
     run_cli(miner=args.miner, author=args.author, filepath=args.file)
-    
+
 if __name__ == "__main__":
     main()

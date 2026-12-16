@@ -1,0 +1,17 @@
+{
+  "blocks": [
+    {
+      "index": 0,
+      "timestamp": "2026-12-16T13:41:24.874507+00:00",
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "merkle_root": "c322a16f8521f1fb36db7954c28c0c000374493ef0c693eac6ff146ce638a1e3",
+      "miner": "Genesis",
+      "nonce": 0,
+      "records": [
+        "Genesis block - Blockchain Technologies 1"
+      ],
+      "block_hash": "fb1e96d44fcae8dd9c28bb2dd0053d69772fe6fb6b7f94b58108aa4874e43665"
+    }
+  ],
+  "pending_records": []
+}

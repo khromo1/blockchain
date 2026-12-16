@@ -94,7 +94,7 @@ def run_cli(miner: str, author: str, filepath: str) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Bitcoin-style Mini Blockchain Console Client")
     parser.add_argument("--miner", default="Miner1", help="Name of the miner (default: Miner1)")
-    parser.add_argument("--author", default="DefaultUser", help="Author name shown in menu")
+    parser.add_argument("--author", default="Temirlan Tynybekov", help="Author name shown in menu")
     parser.add_argument("--file", default="chain.json", help="Shared blockchain JSON file")
     args = parser.parse_args()
     run_cli(miner=args.miner, author=args.author, filepath=args.file)

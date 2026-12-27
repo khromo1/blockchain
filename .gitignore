@@ -1,4 +1,6 @@
 wallet*.json
-blockchain*.json
+pos_chain*.json
+chain.json
+*.tmp
 __pycache__/
 *.pyc

@@ -1,0 +1,4 @@
+wallet*.json
+blockchain*.json
+__pycache__/
+*.pyc
